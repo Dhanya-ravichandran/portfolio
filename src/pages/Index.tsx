@@ -1,12 +1,29 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import Navigation from "@/components/Navigation";
+import HeroSection from "@/components/HeroSection";
+import AboutSection from "@/components/AboutSection";
+import ProjectsSection from "@/components/ProjectsSection";
+import SkillsSection from "@/components/SkillsSection";
+import ArticlesSection from "@/components/ArticlesSection";
+import ProfilesSection from "@/components/ProfilesSection";
+import ContactSection from "@/components/ContactSection";
+import SocialLinks from "@/components/SocialLinks";
+import GradientBlurs from "@/components/GradientBlurs";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div className="relative min-h-screen bg-background overflow-x-hidden hide-scrollbar">
+      <GradientBlurs />
+      <Navigation />
+      <main className="relative z-10">
+        <HeroSection />
+        <AboutSection />
+        <ProjectsSection />
+        <SkillsSection />
+        <ArticlesSection />
+        <ProfilesSection />
+        <ContactSection />
+      </main>
+      <SocialLinks />
     </div>
   );
 };
