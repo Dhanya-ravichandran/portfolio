@@ -1,17 +1,17 @@
 import { useCallback } from "react";
-import Particles from "@tsparticles/react";
+import Particles from "react-tsparticles";
 import { loadSlim } from "tsparticles-slim";
 import type { Engine } from "tsparticles-engine";
 
 const ParticlesBackground = () => {
   const particlesInit = useCallback(async (engine: Engine) => {
-    await loadSlim(engine as any);
+    await loadSlim(engine);
   }, []);
 
   return (
     <Particles
       id="tsparticles"
-      init={particlesInit as any}
+      init={particlesInit}
       options={{
         fullScreen: { enable: false },
         background: { color: { value: "transparent" } },
@@ -38,11 +38,11 @@ const ParticlesBackground = () => {
           move: {
             enable: true,
             speed: 0.8,
-            direction: "none" as const,
-            outModes: { default: "bounce" as const },
+            direction: "none",
+            outModes: { default: "bounce" },
           },
           number: {
-            density: { enable: true, area: 900 },
+            density: { enable: true },
             value: 60,
           },
           opacity: { value: 0.15 },
