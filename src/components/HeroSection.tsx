@@ -1,12 +1,10 @@
 import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import FloatingScene from "./FloatingScene";
-import ParticlesBackground from "./ParticlesBackground";
 
 const HeroSection = () => {
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      <ParticlesBackground />
       <FloatingScene />
 
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
@@ -25,8 +23,8 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="text-5xl md:text-7xl lg:text-8xl font-bold mb-6"
         >
-          <span className="text-foreground">Your </span>
-          <span className="text-gradient">Name</span>
+          <span className="text-foreground">Dhanya</span>
+          <span className="text-gradient"> Ravichandran</span>
         </motion.h1>
 
         <motion.p
@@ -35,7 +33,7 @@ const HeroSection = () => {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto leading-relaxed"
         >
-          Full-Stack Developer & Creative Technologist crafting immersive digital experiences with modern web technologies.
+          Computer Science graduate passionate about Data Science, AI, and scalable software systems. I transform raw data into intelligent solutions that drive real-world impact.
         </motion.p>
 
         <motion.div

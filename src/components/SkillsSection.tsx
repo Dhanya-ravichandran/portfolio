@@ -2,14 +2,20 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 
 const skills = [
-  { name: "React / Next.js", level: 95 },
-  { name: "TypeScript", level: 90 },
-  { name: "Node.js", level: 88 },
-  { name: "Python", level: 82 },
-  { name: "Three.js / WebGL", level: 75 },
-  { name: "Docker / DevOps", level: 78 },
-  { name: "PostgreSQL", level: 85 },
-  { name: "AWS / Cloud", level: 80 },
+  { name: "Python", level: 95 },
+  { name: "SQL", level: 90 },
+  { name: "Statistical Analysis", level: 88 },
+  { name: "Machine Learning", level: 82 },
+  { name: "Deep Learning", level: 78 },
+  { name: "Azure Data Engineering", level: 70 },
+  { name: "RAG", level: 85 },
+  { name: "LLMs", level: 79 },
+  { name: "NLP", level: 83 },
+  { name: "Tableau", level: 85 },
+  { name: "Git", level: 86 },
+  { name: "GitHub", level: 87 },
+  { name: "Linux", level: 83 },
+  { name: "Excel", level: 80 }
 ];
 
 const SkillsSection = () => {

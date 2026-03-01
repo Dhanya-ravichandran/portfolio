@@ -2,10 +2,10 @@ import { motion } from "framer-motion";
 import { Github, Linkedin, Twitter, Youtube, Instagram } from "lucide-react";
 
 const socials = [
-  { icon: Github, label: "GitHub", href: "#" },
-  { icon: Linkedin, label: "LinkedIn", href: "#" },
-  { icon: Twitter, label: "Twitter", href: "#" },
-  { icon: Youtube, label: "YouTube", href: "#" },
+  { icon: Github, label: "GitHub", href: "https://github.com/Dhanya-ravichandran" },
+  { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/dhanya-ravichandran-57b706294/" },
+  { icon: Twitter, label: "Twitter", href: "https://x.com/DhanyaDhan4499" },
+  { icon: Youtube, label: "YouTube", href: "https://www.youtube.com/@dhanyadhanya6178" },
   { icon: Instagram, label: "Instagram", href: "#" },
 ];
 

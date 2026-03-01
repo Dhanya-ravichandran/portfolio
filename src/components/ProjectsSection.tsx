@@ -1,43 +1,55 @@
-import { motion, useInView } from "framer-motion";
+import { color, motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { ExternalLink, Github } from "lucide-react";
+import { ExternalLink, Factory, Github } from "lucide-react";
 
 const projects = [
   {
-    title: "AI Dashboard",
-    description: "Real-time analytics dashboard with AI-powered insights and predictive modeling.",
-    tags: ["React", "Python", "TensorFlow"],
-    color: "from-primary/20 to-accent/20",
-  },
-  {
-    title: "E-Commerce Platform",
-    description: "Full-stack marketplace with payment integration, inventory management, and analytics.",
-    tags: ["Next.js", "Stripe", "PostgreSQL"],
-    color: "from-glow-warm/20 to-primary/20",
-  },
-  {
-    title: "Social Media App",
-    description: "Real-time social platform with stories, live streaming, and AI content moderation.",
-    tags: ["React Native", "Firebase", "Node.js"],
-    color: "from-accent/20 to-glow-warm/20",
-  },
-  {
-    title: "DevOps Pipeline",
-    description: "Automated CI/CD pipeline with containerized microservices and monitoring.",
-    tags: ["Docker", "Kubernetes", "Go"],
+    title: "Agentic AI Compliance Analysis System",
+    description: "Multi-agent RAG system built with LangGraph and Pinecone to analyze GDPR and EU AI Act regulations. Reduced manual legal review time by 70–80% while improving response reliability through self-correcting agent workflows.",
+    tags:  ["Python","LangGraph", "RAG", "Pinecone", "Groq LLM","Sentence-Transformers", "Tavily", "Streamlit"],
     color: "from-primary/20 to-glow-warm/20",
+    github: "https://github.com/Dhanya-ravichandran/agentic-ai-compliance-checker",
+    live: "#",
   },
   {
-    title: "Blockchain Wallet",
-    description: "Secure cryptocurrency wallet with multi-chain support and DeFi integration.",
-    tags: ["Solidity", "Web3.js", "React"],
+    title: "Data Science Toolkit",
+    description: "Comprehensive collection of data science implementations including data preprocessing, exploratory analysis, statistical modeling, and machine learning algorithms built for hands-on experimentation and learning.",
+    tags: ["Python", "Pandas", "NumPy", "Scikit-learn", "Jupyter"],
+    color: "from-primary/20 to-accent/20",
+    github: "https://github.com/Dhanya-ravichandran/Data-science",
+    live: "#",
+  },
+  {
+    title: "User-Driven RAG Application",
+    description: " Conversational Retrieval-Augmented Generation (RAG) system that enables users to query custom knowledge sources like PDFs and YouTube transcripts. Ensures grounded, context-aware responses while minimizing hallucinations using vector search and LLMs.",
+    tags: ["Python", "LangChain", "LLMs", "ChromaDB", "RAG", "Streamlit"],
+    color: "from-glow-warm/20 to-primary/20",
+    github: "https://github.com/Dhanya-ravichandran/Rag",
+    live: "#",
+  },
+  {
+    title: "AI-Powered Resume Screening System",
+    description: "NLP-based automated resume classification system trained on 5,000+ resumes, achieving 92% accuracy and reducing manual shortlisting effort by 60% through optimized text preprocessing and model tuning.",
+    tags: ["Python", "NLP", "Scikit-learn", "Machine Learning", "Text Classification", "Streamlit"],
+    color: "from-accent/20 to-glow-warm/20",
+    github: "",
+    live: "#"
+  },
+  {
+    title: "Production-Grade Azure ETL Pipeline",
+    description: "Cloud-native ETL pipeline built using Azure Data Factory, Data Lake Gen2, and Azure SQL. Implemented scalable data transformations and star schema modeling, improving data quality by 40% and reducing query latency by 30%.",
+    tags: ["Azure Data Factory", "Azure Data Lake", "Azure SQL", "Data Engineering", "ETL", "Python"],
     color: "from-glow-warm/20 to-accent/20",
+    github: "#",
+    live: "#",
   },
   {
-    title: "Portfolio CMS",
-    description: "Headless CMS with drag-and-drop builder and theme customization engine.",
-    tags: ["TypeScript", "GraphQL", "Prisma"],
+    title: "Stock Price Forecasting System",
+    description: "End-to-end time-series forecasting model using LSTM networks, improving prediction accuracy by 18% and reducing forecasting error by 22% through feature engineering and hyperparameter tuning.",
+    tags: ["Python", "LSTM", "Time Series", "Sarima", "Streamlit"],
     color: "from-accent/20 to-primary/20",
+    github: "#",
+    live: "#",
   },
 ];
 
@@ -80,8 +92,24 @@ const ProjectsSection = () => {
                     </span>
                   </div>
                   <div className="flex gap-3">
-                    <Github size={18} className="text-muted-foreground hover:text-primary transition-colors" />
-                    <ExternalLink size={18} className="text-muted-foreground hover:text-primary transition-colors" />
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="View source on GitHub"
+                    >
+                      <Github size={18} className="text-muted-foreground hover:text-primary transition-colors" />
+                    </a>
+                    {project.live && (
+                      <a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="View live site"
+                      >
+                        <ExternalLink size={18} className="text-muted-foreground hover:text-primary transition-colors" />
+                      </a>
+                    )}
                   </div>
                 </div>
                 <h3 className="text-lg font-bold text-foreground mb-2 group-hover:text-primary transition-colors">

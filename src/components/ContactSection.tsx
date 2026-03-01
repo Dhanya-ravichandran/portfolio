@@ -1,11 +1,17 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
 import { Send, CheckCircle, Download } from "lucide-react";
+import emailjs from "@emailjs/browser";
+
+const EMAILJS_SERVICE_ID = "service_wt05isw";
+const EMAILJS_TEMPLATE_ID = "template_1wtl8vr";
+const EMAILJS_PUBLIC_KEY = "7yXKQDP-gB1zMk0W-";
 
 const ContactSection = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   const [sent, setSent] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [form, setForm] = useState({ name: "", email: "", message: "" });
   const [errors, setErrors] = useState<Record<string, string>>({});
 
@@ -18,12 +24,27 @@ const ContactSection = () => {
     return Object.keys(e).length === 0;
   };
 
-  const handleSubmit = (ev: React.FormEvent) => {
+  const handleSubmit = async (ev: React.FormEvent) => {
     ev.preventDefault();
-    if (validate()) {
+    if (!validate()) return;
+
+    setIsSubmitting(true);
+    try {
+      await emailjs.send(
+        EMAILJS_SERVICE_ID,
+        EMAILJS_TEMPLATE_ID,
+        {
+          name: form.name,
+          email: form.email,
+          message: form.message,
+        },
+        EMAILJS_PUBLIC_KEY,
+      );
       setSent(true);
-      setTimeout(() => setSent(false), 3000);
       setForm({ name: "", email: "", message: "" });
+      setTimeout(() => setSent(false), 3000);
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
@@ -53,7 +74,8 @@ const ContactSection = () => {
           className="flex justify-center mb-10"
         >
           <motion.a
-            href="#"
+            href="/Dhanya_Ravichandran_Resume.pdf"
+            download
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             className="group flex items-center gap-3 px-6 py-3 rounded-lg border border-primary/30 text-primary hover:bg-primary/10 transition-colors font-mono text-sm"
@@ -103,13 +125,18 @@ const ContactSection = () => {
 
           <motion.button
             type="submit"
-            whileHover={{ scale: 1.02 }}
-            whileTap={{ scale: 0.98 }}
-            className="w-full py-3 rounded-lg bg-primary text-primary-foreground font-semibold flex items-center justify-center gap-2 animate-pulse-glow"
+            disabled={isSubmitting}
+            whileHover={!isSubmitting ? { scale: 1.02 } : {}}
+            whileTap={!isSubmitting ? { scale: 0.98 } : {}}
+            className="w-full py-3 rounded-lg bg-primary text-primary-foreground font-semibold flex items-center justify-center gap-2 animate-pulse-glow disabled:opacity-70 disabled:cursor-not-allowed"
           >
             {sent ? (
               <>
                 <CheckCircle size={18} /> Sent Successfully!
+              </>
+            ) : isSubmitting ? (
+              <>
+                <Send size={18} /> Sending...
               </>
             ) : (
               <>

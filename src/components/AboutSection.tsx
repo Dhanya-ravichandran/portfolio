@@ -1,12 +1,12 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { Code2, Rocket, Award, Coffee } from "lucide-react";
+import { Code2, Rocket, Brain, Coffee } from "lucide-react";
 
 const stats = [
-  { icon: Code2, label: "Projects Completed", value: "50+" },
-  { icon: Rocket, label: "Years Experience", value: "5+" },
-  { icon: Award, label: "Awards Won", value: "12" },
+  { icon: Code2, label: "Projects Completed", value: "20+" },
+  { icon: Rocket, label: "Internships", value: "2+" },
+  { icon: Brain, label: "Skills", value: "12+" },
   { icon: Coffee, label: "Cups of Coffee", value: "∞" },
 ];
 
@@ -36,19 +36,23 @@ const AboutSection = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <p className="text-muted-foreground leading-relaxed mb-6">
-              I'm a passionate developer who loves building things that live on the internet. 
-              My interest in web development started back in 2018 when I decided to try customizing 
-              a Tumblr theme — turns out hacking together a custom reblog button taught me a lot 
-              about HTML & CSS!
+              I’m a Computer Science graduate passionate about data science and artificial intelligence. 
+              My interest in technology started with curiosity about how data can influence decisions — 
+              and that curiosity quickly turned into building machine learning models, ETL pipelines, 
+              and AI-powered applications that solve real-world problems.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Fast-forward to today, I've had the privilege of working at a start-up, a large 
-              corporation, and a student-led design studio. My main focus these days is building 
-              accessible, inclusive products and digital experiences.
+              Fast-forward to today, I’ve had the opportunity to work as a Data Science Intern, 
+              where I built an LSTM-based stock forecasting model, developed an NLP-powered resume screening system, 
+              and worked on cloud-based data engineering projects using Azure. 
+              My main focus these days is designing scalable AI systems and
+              transforming raw data into meaningful insights that create measurable impact.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              When I'm not coding, you'll find me exploring new technologies, contributing to 
-              open-source projects, or writing articles about web development.
+              When I’m not working with data, you’ll find me exploring advancements in Generative AI,
+              experimenting with new ML tools, or strengthening my problem-solving skills. 
+              Beyond tech, I’m also a state-level hockey player — 
+              an experience that has shaped my discipline, resilience, and team mindset both on and off the field.
             </p>
           </motion.div>
 

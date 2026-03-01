@@ -3,12 +3,12 @@ import { useRef } from "react";
 import { ExternalLink } from "lucide-react";
 
 const profiles = [
-  { name: "GitHub", handle: "@yourname", url: "#", emoji: "🐙" },
-  { name: "LeetCode", handle: "@yourname", url: "#", emoji: "🧩" },
-  { name: "SkillRack", handle: "@yourname", url: "#", emoji: "🏆" },
-  { name: "HackerRank", handle: "@yourname", url: "#", emoji: "💻" },
-  { name: "CodeForces", handle: "@yourname", url: "#", emoji: "⚡" },
-  { name: "Stack Overflow", handle: "@yourname", url: "#", emoji: "📚" },
+  { name: "GitHub", handle: "@Dhanya-ravichandran", url: "https://github.com/Dhanya-ravichandran", emoji: "🐙" },
+  { name: "LeetCode", handle: "@Dhanya Dhanya", url: "https://leetcode.com/u/kxBvjo2BKD/", emoji: "🧩" },
+  { name: "Kaggle", handle: "@dhanyaravi1125", url: "https://www.kaggle.com/dhanyaravi1125", emoji: "🏆" },
+  { name: "HackerRank", handle: "@ddhanya376", url: "https://www.hackerrank.com/profile/ddhanya376", emoji: "💻" },
+  { name: "LinkedIn", handle: "@dhanya-ravichandran-57b706294", url: "https://www.linkedin.com/in/dhanya-ravichandran-57b706294/", emoji: "⚡" },
+  { name: "geeksforgeeks.", handle: "@Dhanya Dhanya", url: "https://www.geeksforgeeks.org/profile/ddhanyhzwp", emoji: "📚" },
 ];
 
 const ProfilesSection = () => {

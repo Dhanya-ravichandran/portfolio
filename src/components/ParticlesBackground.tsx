@@ -22,8 +22,8 @@ const ParticlesBackground = () => {
             onClick: { enable: true, mode: "push" },
           },
           modes: {
-            grab: { distance: 140, links: { opacity: 0.5 } },
-            push: { quantity: 2 },
+            grab: { distance: 180, links: { opacity: 0.8 } },
+            push: { quantity: 3 },
           },
         },
         particles: {
@@ -32,26 +32,26 @@ const ParticlesBackground = () => {
             color: "#2dd4bf",
             distance: 150,
             enable: true,
-            opacity: 0.08,
-            width: 1,
+            opacity: 0.25,
+            width: 1.2,
           },
           move: {
             enable: true,
-            speed: 0.8,
+            speed: 1,
             direction: "none",
             outModes: { default: "bounce" },
           },
           number: {
             density: { enable: true },
-            value: 60,
+            value: 90,
           },
-          opacity: { value: 0.15 },
+          opacity: { value: 0.35 },
           shape: { type: "circle" },
-          size: { value: { min: 1, max: 3 } },
+          size: { value: { min: 1.5, max: 4 } },
         },
         detectRetina: true,
       }}
-      className="absolute inset-0 z-0"
+      className="absolute inset-0 z-0 pointer-events-none"
     />
   );
 };
